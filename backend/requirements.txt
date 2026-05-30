@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+textblob
+nltk
+transformers
+torch
+pydantic
+python-multipart
+sentencepiece
